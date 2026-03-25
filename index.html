@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GamersDC - Handcrafted Journey</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Cinzel:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="app">
+    
+    <!-- Cinematic Scroll Track -->
+    <div id="climb-sequence">
+      <!-- Sticky container locks to screen while scrolling the track -->
+      <div id="sticky-mountain">
+        
+        <!-- Video Background Scrubbed via Scroll (Optimized All-Intra Encoding) -->
+        <video id="climber-video" src="/assets/climber_keyframes.mp4" muted playsinline preload="auto" class="mountain-bg"></video>
+
+        <!-- Cinematic Text Overlays -->
+        <div id="text-1" class="climb-text">
+          <h1 class="dramatic-title">GAMERSDC</h1>
+          <p class="handwritten-subtitle">The Ascent Begins.</p>
+        </div>
+        
+        <div id="text-2" class="climb-text">
+          <p class="handwritten-subtitle" style="font-size:3rem;">Every line of code is a step up the mountain.</p>
+        </div>
+
+        <div id="text-3" class="climb-text">
+          <p class="handwritten-subtitle" style="font-size:3rem;">Crafting digital worlds, one pixel at a time.</p>
+        </div>
+
+        <div id="text-4" class="climb-text">
+          <p class="handwritten-subtitle" style="font-size:3rem;">The air gets thinner, but the focus sharpens.</p>
+        </div>
+        
+        <div id="text-5" class="climb-text">
+          <h1 class="dramatic-title">THE WORKS</h1>
+          <p class="handwritten-subtitle">The tools forged on the climb.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- destination works (appears seamlessly after the climb) -->
+    <div id="destination-works">
+      <div class="manga-page max-width-container">
+        
+        <!-- Work 1 -->
+        <section class="panel mt-4 projects-panel">
+          <div class="panel-header">
+             <h2 class="section-title">Work.GamersDC.in</h2>
+          </div>
+          <p class="handwritten-text">An opensource productivity tool still in beta.</p>
+          <a href="https://work.gamersdc.in" target="_blank" class="rough-btn primary-manga-link">View Project</a>
+        </section>
+
+        <!-- Work 2 -->
+        <section class="panel mt-4 projects-panel" style="background: repeating-linear-gradient(-45deg, transparent, transparent 10px, #e0e0e0 10px, #e0e0e0 12px);">
+          <div class="panel-header">
+             <h2 class="section-title">Focus.GamersDC.in</h2>
+          </div>
+          <p class="handwritten-text">A minimalist pomodoro timer like no other.</p>
+          <a href="https://focus.gamersdc.in" target="_blank" class="rough-btn">View Project</a>
+          <!-- Added Gear parallax back because it looks cool here -->
+          <img src="/assets/manga_climbing_gear.png" alt="Climbing Gear" class="decorative-gear parallax" data-speed="-0.1" style="transform: scaleX(-1); right: 1rem; opacity: 0.7;" />
+        </section>
+
+        <footer class="panel footer-panel mt-4" style="padding: 1rem;">
+          <h2 class="section-title" style="font-size:1.8rem;">The Official Domain</h2>
+          <p class="handwritten-text">Discover more about the creator, the vision, and the continuous ascent.</p>
+          <a href="https://akhileshdixit.com" target="_blank" class="rough-btn primary-manga-link" style="margin-bottom:1rem;">
+            Visit AkhileshDixit.com
+          </a>
+          <div class="panel-footer-scribble" style="margin-top: 1rem;">--- End of Chapter ---</div>
+        </footer>
+
+      </div>
+    </div>
+
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
